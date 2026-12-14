@@ -55,13 +55,13 @@ Videos: only their preview image is copied. The video itself plays from Drive, b
 
 ## Previewing locally
 
-Browsers block `fetch()` from `file://`, so run a small server from this folder:
+Browsers block `fetch()` from `file://`, so run the small server in `scripts/` from this folder:
 
 ```
-python -m http.server 8000
+python scripts/serve.py
 ```
 
-then open http://localhost:8000.
+then open http://localhost:8000. It tells the browser not to reuse old copies, so new photos show after a normal refresh. (Plain `python -m http.server` works too, but then you need Ctrl+Shift+R to see changes.)
 
 ## Publishing on GitHub Pages
 
