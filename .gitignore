@@ -1,0 +1,10 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# Drive export downloads, if one is dropped in here by mistake
+media-library-export*.zip
+
+node_modules/

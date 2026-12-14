@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media Library</title>
+<meta name="description" content="Photos and videos from UNICON, Ground Zero and Lessons, filterable by event and sub-event.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <h1>Media Library</h1>
+      <p id="summary">Loading…</p>
+    </div>
+    <label class="search" for="q">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>
+      <input id="q" type="search" placeholder="Search file name or session" autocomplete="off">
+    </label>
+  </div>
+</header>
+
+<nav class="filters" aria-label="Filters">
+  <div class="filters-inner">
+    <div class="frow">
+      <span class="flabel">Event</span>
+      <div class="chips" id="events" role="group" aria-label="Event"></div>
+    </div>
+    <div class="frow" id="subWrap" hidden>
+      <span class="flabel">Sub-event</span>
+      <div class="chips" id="subs" role="group" aria-label="Sub-event"></div>
+    </div>
+    <div class="frow frow-tail">
+      <span class="flabel">Type</span>
+      <div class="seg" id="types" role="group" aria-label="Media type"></div>
+      <label class="session" id="sessionWrap" hidden>
+        <span class="flabel">Session</span>
+        <select id="session"></select>
+      </label>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div id="empty" class="empty" hidden></div>
+  <div id="grid" class="grid"></div>
+  <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+</main>
+
+<dialog id="viewer" aria-label="Preview">
+  <div class="v-body">
+    <button class="v-close" id="vClose" type="button" aria-label="Close">×</button>
+    <button class="v-nav v-prev" id="vPrev" type="button" aria-label="Previous">‹</button>
+    <figure class="v-fig">
+      <img id="vImg" alt="">
+      <div id="vNoPrev" class="v-noprev" hidden>No preview available</div>
+    </figure>
+    <button class="v-nav v-next" id="vNext" type="button" aria-label="Next">›</button>
+    <div class="v-meta">
+      <div class="v-text">
+        <strong id="vName"></strong>
+        <span id="vWhere"></span>
+      </div>
+      <a id="vOpen" class="btn" target="_blank" rel="noopener">Open original in Drive ↗</a>
+    </div>
+  </div>
+</dialog>
+
+<script src="app.js?v=5"></script>
+</body>
+</html>

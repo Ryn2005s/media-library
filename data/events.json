@@ -1,0 +1,124 @@
+{
+  "_help": "Events appear on the site in this order. 'subs' sets the order of the sub-event chips; any sub-event found in the media but not listed here is added at the end. 'drive' links show while a Drive event has no media listed yet.",
+  "events": [
+    {
+      "id": "unicon-2026",
+      "name": "UNICON 2026",
+      "group": "UNICON",
+      "subs": ["Core Team", "Pitch", "Talks & Panels", "Workshops", "Startup Carnival", "Sponsors", "Ceremonies & Guests", "Awards", "Group Photos", "Speaker Portraits", "Audience & Candids", "Emcees", "Registration", "Catering", "Venue", "Signage & Branding", "Publicity Artwork", "Logos", "Other Photos", "Internal References"]
+    },
+    {
+      "id": "unicon-2025",
+      "name": "UNICON 2025",
+      "group": "UNICON",
+      "subs": ["Core Team", "Ceremonies & Guests", "Publicity Artwork", "Logos", "Internal References"]
+    },
+    {
+      "id": "unicon-2024",
+      "name": "UNICON 2024",
+      "group": "UNICON",
+      "subs": ["Pitch", "Talks & Panels", "Workshops", "Startup Carnival", "Ceremonies & Guests", "Awards", "Group Photos", "Audience & Candids", "Registration"]
+    },
+    {
+      "id": "gz-2025",
+      "name": "Ground Zero 2025",
+      "group": "Ground Zero",
+      "subs": ["Day 1", "Day 7", "Participant Photos", "The Big Picture @ Suntec", "Partner: AVA", "Partner: UOB"],
+      "drive": [
+        { "label": "Raw Content (Day 1, Day 7, Participants, AVA, UOB)", "url": "https://drive.google.com/drive/folders/1ZJPj23b2i_aMF0GPLgE_uwemvwZZ4mPt" },
+        { "label": "Suntec The Big Picture (videos)", "url": "https://drive.google.com/drive/folders/1EXgFeVYm2CxvihGBdBq62q_jcog63Of_" }
+      ]
+    },
+    {
+      "id": "gz-2024",
+      "name": "Ground Zero 2024",
+      "group": "Ground Zero",
+      "subs": ["Exhibition", "Finalist Pitch", "Prize Presentation", "Side Quest", "Lunch", "Behind the Scenes", "General Photos", "Graphics & Visuals", "Unsorted"],
+      "drive": [
+        { "label": "Photos (Exhibition, Finalist pitch, Lunch, Operation BTS, Prize Presentation, Side Quest)", "url": "https://drive.google.com/drive/folders/1EwaqiB_LRcen1YYKPqHNa90UMsel7pkp" },
+        { "label": "Visuals (Graphics, Nov '24)", "url": "https://drive.google.com/drive/folders/1zBsfc4ETX_5slOhtSjYAiLvGGgOcPiNA" }
+      ]
+    },
+    {
+      "id": "gz-assets",
+      "name": "Ground Zero Brand Assets",
+      "group": "Ground Zero",
+      "subs": ["Logos", "Promo Posters", "Merch"],
+      "drive": [
+        { "label": "Marketing drive (Logos, Merch, Promo posters)", "url": "https://drive.google.com/drive/folders/1asyk4wOQ2Ew2q9gAaRpbaCfFTqd5HcPR" }
+      ]
+    },
+    {
+      "id": "lessons",
+      "name": "Lessons",
+      "group": "Lessons",
+      "subs": ["Lesson 1", "Lesson 2", "Lesson 3", "Lesson 4", "Lesson 5", "Lesson 6", "Lesson 8", "Lesson 9"],
+      "drive": [
+        { "label": "Lesson photos", "url": "https://drive.google.com/drive/folders/1EWHZHXZh1AuPClP4cAm_FWbTpw1jUENg" },
+        { "label": "Lesson videos", "url": "https://drive.google.com/drive/folders/1hjgqREj2zwZFWfTjGA28FHUBz8weZ_zz" }
+      ]
+    },
+    {
+      "id": "catalystx-2024",
+      "name": "CatalystX 2024",
+      "group": "NES Events",
+      "subs": ["Photos"],
+      "drive": [{ "label": "0010 - CatalystX 2024", "url": "https://drive.google.com/drive/folders/13VdspchecZ7VX5705lQH3gNU3MRmVzZw" }]
+    },
+    {
+      "id": "nes-start-2024",
+      "name": "NES Start 2024/25",
+      "group": "NES Events",
+      "subs": ["Photos"],
+      "drive": [{ "label": "0009 - NES Start 2024/2025 Phase 1", "url": "https://drive.google.com/drive/folders/13VdspchecZ7VX5705lQH3gNU3MRmVzZw" }]
+    },
+    {
+      "id": "student-life-fair-2024",
+      "name": "Student Life Fair 2024",
+      "group": "NES Events",
+      "subs": ["Photos"],
+      "drive": [{ "label": "0007 - Student Life Fair 2024", "url": "https://drive.google.com/drive/folders/13VdspchecZ7VX5705lQH3gNU3MRmVzZw" }]
+    },
+    {
+      "id": "nes-singcham-mou",
+      "name": "NES x SingCham MOU Signing",
+      "group": "NES Events",
+      "subs": ["Photos"],
+      "drive": [{ "label": "0006 - NES x SingCham MOU Signing", "url": "https://drive.google.com/drive/folders/13VdspchecZ7VX5705lQH3gNU3MRmVzZw" }]
+    },
+    {
+      "id": "nes-eoy-cohesion-2023",
+      "name": "NES EOY Cohesion 2023",
+      "group": "NES Events",
+      "subs": ["Photos"],
+      "drive": [{ "label": "0004 - NES 2023 EOY Cohesion", "url": "https://drive.google.com/drive/folders/13VdspchecZ7VX5705lQH3gNU3MRmVzZw" }]
+    },
+    {
+      "id": "catalystxai-2023",
+      "name": "CATALYSTxAI AY23/24",
+      "group": "NES Events",
+      "subs": ["Photos"],
+      "drive": [{ "label": "0003 - CATALYSTxAI AY2023/2024", "url": "https://drive.google.com/drive/folders/13VdspchecZ7VX5705lQH3gNU3MRmVzZw" }]
+    },
+    {
+      "id": "nes-welcome-night-2023",
+      "name": "NES Welcome Night AY23/24",
+      "group": "NES Events",
+      "subs": ["Photos"],
+      "drive": [{ "label": "0002 - NES Welcome Night AY2023/2024", "url": "https://drive.google.com/drive/folders/13VdspchecZ7VX5705lQH3gNU3MRmVzZw" }]
+    },
+    {
+      "id": "atlas-incubator-2023",
+      "name": "Atlas Incubator 2023",
+      "group": "NES Events",
+      "subs": ["Photos"],
+      "drive": [{ "label": "0001 - Atlas Incubator 2023 Batch", "url": "https://drive.google.com/drive/folders/13VdspchecZ7VX5705lQH3gNU3MRmVzZw" }]
+    },
+    {
+      "id": "nes-resources",
+      "name": "NES Society Resources",
+      "group": "NES Events",
+      "subs": ["Core Team", "Logos", "Mascots", "Publicity Artwork"]
+    }
+  ]
+}
